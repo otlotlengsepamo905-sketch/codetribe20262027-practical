@@ -1,0 +1,18 @@
+write algorithm steps for calculation
+
+step 1 the user input the number 
+step 2 the user need to add subtraction
+step 3 the user need to add the second number
+step 4  the user need to calculate  all the number
+step 5  the user will get  the results
+
+
+sorting number in array
+
+number 2, 10, 8, 10 ,20 ,15
+step 1 : 2 >= 10 false is not greater
+step 2 : 10 <= 8 true it is less
+step 3 : 10 => 20  false it is not greater
+step 4 : 20 <= 15 true it is less
+
+ in array format : 2,8,10,10,15,20
