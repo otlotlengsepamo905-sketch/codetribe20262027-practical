@@ -1,4 +1,4 @@
-let recordn ={
+let record={
 name:"kabelo",
 age : 25,
 Number: 2254 ,
